@@ -1,0 +1,16 @@
+/* utility-first */
+.grid {/* Caixa para organizar tudo em linhas e colunas */
+  display: grid;
+}
+
+.grid-flow-col {/* Colocar o conteudo um do lado do outro em linha */
+  grid-auto-flow: column;
+}
+
+.grid-cols-2 {/* Dividir a caixa em 2 espaços iguais */
+  grid-template-columns: 1fr 1fr;
+}
+
+.gap-16 { /* Espaço entre o conteudo */
+  gap: 16px;
+}
